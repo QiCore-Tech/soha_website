@@ -16,8 +16,7 @@ import { homeDisplayHeading } from "../lib/home-typography";
 
 const productSiteUrl = "https://www.oyscat.com/";
 
-// Same workspace demo as the Oyscat page (#system).
-const productVideo = { src: "/media/v3/workspace-demo.mp4", poster: "/media/v3/workspace-poster.jpg", label: messages.oyscat.oyscatWorkspaceDemo };
+const productVideo = { src: "/media/v3/workspace-demo2.mov", poster: "/media/v3/workspace-poster.jpg", label: messages.oyscat.oyscatWorkspaceDemo };
 
 const productFeatures = [
   messages.homeScreens.productFeatureDesign,
@@ -183,7 +182,7 @@ function ProductVideo() {
       data-aria-label-en={productVideo.label.en}
       className="block aspect-[16/9] w-full object-cover"
     >
-      <source src={productVideo.src} type="video/mp4" />
+      <source src={productVideo.src} />
     </video>
   );
 }
